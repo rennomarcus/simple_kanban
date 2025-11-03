@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Kanban</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <!-- React via CDN for simplicity -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      window.API_BASE = ''; // same origin; FastAPI serves this as /app; API root at '/'
+    </script>
+    <script src="./app.js"></script>
+  </body>
+</html>
